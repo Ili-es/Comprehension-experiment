@@ -37,7 +37,7 @@ When the researcher says **"go"**, submit the form **once with Snippet = START**
 
 After that, send **one form submission for each snippet**, as soon as you finish it:
 
-1. Enter your participant code (for example `P07`).
+1. Enter your participant code (for example `A1`).
 2. Choose the snippet number (1 to 8).
 3. Enter the value of `result_N` exactly as Python would return it (for example `23`, `-4` or `cat2`). If you cannot work it out, type `?`.
 4. Rate how confident you are in your answer (1 = guessing, 5 = certain).
